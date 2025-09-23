@@ -10,7 +10,7 @@
     📧 <a href="mailto:me@kamalnady.com">me@kamalnady.com</a> • 
     <a href="https://github.com/DandelionBold">
       <img src="./gifs/location-pin-pointer.gif" alt="Location pin" height="24" />
-      &nbsp;Alexandria, Egypt
+      Alexandria, Egypt
     </a>
   </p>
 
