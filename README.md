@@ -7,7 +7,9 @@
 
   <p align="center">
     📧 <a href="mailto:me@kamalnady.com">me@kamalnady.com</a> • 
-    📍 Alexandria, Egypt
+    <a href="https://github.com/DandelionBold"><img src="./gifs/location-pin-pointer.gif" width="12px">
+    &nbsp;&nbsp;
+    Alexandria, Egypt
   </p>
   <!-- 👀 Profile Views -->
   <p align="center">
