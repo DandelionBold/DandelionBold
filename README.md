@@ -19,6 +19,7 @@
 
   <p>
     📧 <a href="mailto:me@kamalnady.com">me@kamalnady.com</a> • 
+    🌐 <a href="https://kamalnady.com">kamalnady.com</a> • 
     <a href="https://maps.app.goo.gl/rxSRiHy9tuGqy1YD8"> <img src="./gifs/location-pin-pointer.gif" alt="Location pin" height="17" /></a>
     <a href="https://maps.app.goo.gl/rxSRiHy9tuGqy1YD8">Cairo, Egypt</a>
   </p>
